@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/life/static/css/main.e05335df.css",
+    "main.js": "/life/static/js/main.09da9b85.js",
+    "static/js/488.9ede2e2d.chunk.js": "/life/static/js/488.9ede2e2d.chunk.js",
+    "service-worker.js": "/life/service-worker.js",
+    "index.html": "/life/index.html",
+    "main.e05335df.css.map": "/life/static/css/main.e05335df.css.map",
+    "main.09da9b85.js.map": "/life/static/js/main.09da9b85.js.map",
+    "488.9ede2e2d.chunk.js.map": "/life/static/js/488.9ede2e2d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e05335df.css",
+    "static/js/main.09da9b85.js"
+  ]
+}
